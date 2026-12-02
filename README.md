@@ -5,7 +5,7 @@ Nineteen interactive portfolio prototypes built with Leandro Sinatra's 19 real p
 Live preview via GitHub Pages: **https://itsleoiso.github.io/gptsp.github.com/**
 
 ## Wave 6 — Immobilienfotografie (`19`, Kunden-Website)
-19. **[19 — Immobilien (Launch-Paket für Immobilienfotografie)](concept-19-immobilien.html)** — Umsetzung des *Immobilienfotografie Launch-Pakets*: neue Positionierung («Immobilienfotografie im Seeland und in Bern»), Pakete Kompakt/Standard/Premium (ohne Preise), Ablauf, Bildnutzung, FAQ, validiertes Anfrageformular (öffnet vorbereitete E-Mail), kundenorientierter About-Text, Portfolio, JSON-LD und Open-Graph-Meta. Lieferzeit und Einsatzgebiet sind Vorschläge; Impressum/Datenschutz sind Platzhalter; Referenzbild ist eine Architekturstudie als Platzhalter.
+19. **[19 — Immobilien (Launch-Paket für Immobilienfotografie)](concept-19-immobilien.html)** — Umsetzung des *Immobilienfotografie Launch-Pakets*: neue Positionierung («Immobilienfotografie im Seeland und in Bern»), Pakete Kompakt/Standard/Premium (ohne Preise), Ablauf, Bildnutzung, FAQ, validiertes Anfrageformular (öffnet vorbereitete E-Mail), kundenorientierter About-Text, Portfolio, JSON-LD und Open-Graph-Meta. Lieferzeit und Einsatzgebiet sind Vorschläge; Impressum/Datenschutz sind Platzhalter; alle Bilder sind Platzhalter.
 
 ## Wave 5 — 90s UK Jungle Edition (`17`–`18`, Purely Visual & Silent, Non-Webpage)
 17. **[17 — AKAI-168 (Atmospheric Jungle Visual Sampler)](concept-17-jungle-sampler.html)** — 1995 *Good Looking* / Akai S950 hardware sampler deck with 18 backlit rubber MPC pads, series bank soloing, silent 168 BPM Amen breakbeat oscilloscope, phosphor LCD studio flip, and a 10" acetate dubplate crate (`Archiv · 100`).

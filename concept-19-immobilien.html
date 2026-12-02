@@ -13,8 +13,6 @@
   <meta name="description" content="Immobilienfotografie in Lyss, Biel und Bern: klare, helle Bilder für Inserate und Exposés. Pakete auf Anfrage, Lieferung innert 48 Stunden. Jetzt Shooting anfragen.">
   <meta property="og:title" content="Immobilienfotografie Seeland &amp; Bern — Leandro Sinatra">
   <meta property="og:description" content="Klare, helle Bilder, die Inserate öffnen lassen. Lieferung innert 48 Stunden.">
-  <meta property="og:image" content="Arbeiten/temple-of-concordia-sicily.webp">
-  <meta property="og:image:alt" content="Frontale Architekturaufnahme des Tempels der Eintracht bei klarem Licht">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -163,15 +161,13 @@
     /* Portfolio */
     .gallery { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
     .gallery figure { margin: 0; }
-    .gallery button { display: block; width: 100%; padding: 0; overflow: hidden; background: var(--surface); }
-    .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--ease-out); }
-    .gallery button:hover img { transform: scale(1.025); }
     .gallery figcaption { display: flex; justify-content: space-between; margin-top: 8px; font-size: 11px; color: var(--muted); }
-    .g1 { grid-column: span 12; } .g1 button { aspect-ratio: 21 / 9; }
-    .g2 { grid-column: span 5; } .g2 button { aspect-ratio: 4 / 5; }
-    .g3 { grid-column: span 4; } .g3 button { aspect-ratio: 3 / 4; }
-    .g4 { grid-column: span 4; } .g4 button { aspect-ratio: 3 / 4; }
-    .g5 { grid-column: span 4; } .g5 button { aspect-ratio: 3 / 4; }
+    .g1 { grid-column: span 12; } .g1 .ph { aspect-ratio: 21 / 9; }
+    .g2 { grid-column: span 5; } .g2 .ph { aspect-ratio: 4 / 5; }
+    .g3 { grid-column: span 4; } .g3 .ph { aspect-ratio: 3 / 4; }
+    .g4 { grid-column: span 4; } .g4 .ph { aspect-ratio: 3 / 4; }
+    .g5 { grid-column: span 4; } .g5 .ph { aspect-ratio: 3 / 4; }
+    .ph { width: 100%; background: var(--surface); border: 1px dashed var(--hairline-strong); display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 11px; }
     .placeholder-note { margin-top: 24px; padding: 14px 18px; border: 1px dashed var(--hairline-strong); font-size: 13px; color: var(--muted); }
 
     /* About */
@@ -226,13 +222,6 @@
     .legal { margin-top: 40px; padding: 20px 24px; background: var(--surface); font-size: 13px; color: var(--body); }
     .legal h3 { font-size: 14px; margin-bottom: 6px; }
     .legal + .legal { margin-top: 12px; }
-
-    /* Lightbox */
-    .lightbox { position: fixed; inset: 0; z-index: 2000; background: var(--bg); display: none; flex-direction: column; }
-    .lightbox.is-open { display: flex; }
-    .lb-top { display: flex; justify-content: space-between; align-items: center; padding: 16px var(--pad-x); font-size: 11px; }
-    .lb-stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 0 var(--pad-x) var(--pad-x); }
-    .lb-stage img { max-width: 100%; max-height: 100%; object-fit: contain; }
 
     @media (max-width: 960px) {
       .hero-grid, .two, .about-grid, .form-grid { grid-template-columns: 1fr; }
@@ -291,8 +280,8 @@
         <p class="hero-sign">Leandro Sinatra · Fotograf aus Lyss · Klarheit statt Dekoration, Struktur statt Zufall.</p>
       </div>
       <figure class="hero-fig">
-        <img src="Arbeiten/temple-of-concordia-sicily.webp" alt="Frontale Architekturaufnahme des Tempels der Eintracht bei klarem Licht" width="2200" height="1467">
-        <figcaption class="mono"><span>Architekturstudie · Platzhalter</span><span>Gerade Linien, ehrliche Farben</span></figcaption>
+        <div class="ph" role="img" aria-label="Platzhalter: Hauptbild Immobilie" style="aspect-ratio:4/3"><span class="mono">Platzhalter · Hauptbild</span></div>
+        <figcaption class="mono"><span>Platzhalter · Hauptbild</span><span>Gerade Linien, ehrliche Farben</span></figcaption>
       </figure>
     </div>
   </section>
@@ -399,9 +388,9 @@
   <!-- PORTFOLIO -->
   <section class="block" id="portfolio">
     <div class="wrap">
-      <div class="section-bar mono"><span class="label">Portfolio</span><span>Architektur</span></div>
+      <div class="section-bar mono"><span class="label">Portfolio</span><span>Referenzen</span></div>
       <h2>Mein Blick für Linie, Licht und Proportion</h2>
-      <p class="lead">Eine Architekturstudie als Platzhalter. Referenzobjekte folgen, sobald die ersten Shootings abgeschlossen sind.</p>
+      <p class="lead">Platzhalter für die ersten Referenzobjekte. Referenzobjekte folgen, sobald die ersten Shootings abgeschlossen sind.</p>
       <div class="gallery" id="gallery" style="margin-top:40px"></div>
       <p class="placeholder-note">Platzhalter: Hier kommen 2 vollständige Immobilien-Sets (je 12–15 Bilder) hin, sobald sie fotografiert sind (Shot-Liste in Abschnitt 6 des Launch-Pakets).</p>
     </div>
@@ -412,7 +401,7 @@
     <div class="wrap">
       <div class="section-bar mono"><span class="label">Über</span><span>Lyss, Kanton Bern</span></div>
       <div class="about-grid">
-        <img src="Arbeiten/leandro-sinatra-portrait.webp" alt="Porträt von Leandro Sinatra" width="1000" height="1000" loading="lazy">
+        <div class="ph" role="img" aria-label="Platzhalter: Porträt" style="aspect-ratio:1"><span class="mono">Platzhalter · Porträt</span></div>
         <div class="about-copy">
           <h2>Leandro Sinatra</h2>
           <p class="role">Fotograf aus Lyss.</p>
@@ -491,11 +480,6 @@
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto im Vollbild" aria-hidden="true">
-  <div class="lb-top mono"><span id="lbCap"></span><button type="button" class="theme-btn" id="lbClose">Schliessen ✕</button></div>
-  <div class="lb-stage"><img id="lbImg" src="" alt=""></div>
-</div>
-
 <script>
 (() => {
   const EMAIL = "itsleo.iso.contact@gmail.com";
@@ -510,35 +494,18 @@
 
   /* Portfolio (free work, placeholder for real property sets) */
   const WORKS = [
-    { cls: 'g1', file: 'temple-of-concordia-sicily.webp', title: 'Tempel der Eintracht', loc: 'Sizilien', alt: 'Dorischer Tempel der Eintracht im Valle dei Templi', w: 2200, h: 1467 }
+    { cls: 'g1', title: 'Referenzobjekt 01', loc: 'folgt' },
+    { cls: 'g3', title: 'Referenzobjekt 02', loc: 'folgt' },
+    { cls: 'g4', title: 'Referenzobjekt 03', loc: 'folgt' },
+    { cls: 'g5', title: 'Referenzobjekt 04', loc: 'folgt' }
   ];
   const gal = document.getElementById('gallery');
   WORKS.forEach((w, i) => {
     const fig = document.createElement('figure');
     fig.className = w.cls;
-    fig.innerHTML = `<button type="button" aria-label="${w.title} im Vollbild öffnen"><img src="Arbeiten/${w.file}" alt="${w.alt}" width="${w.w}" height="${w.h}" loading="lazy"></button><figcaption class="mono"><span>${String(i+1).padStart(2,'0')} ${w.title}</span><span>${w.loc}</span></figcaption>`;
-    fig.querySelector('button').addEventListener('click', () => openLb(w));
+    fig.innerHTML = `<div class="ph" role="img" aria-label="Platzhalter: ${w.title}"><span class="mono">Platzhalter</span></div><figcaption class="mono"><span>${String(i+1).padStart(2,'0')} ${w.title}</span><span>${w.loc}</span></figcaption>`;
     gal.appendChild(fig);
   });
-
-  /* Lightbox */
-  const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
-  let lastFocus = null;
-  function openLb(w) {
-    lastFocus = document.activeElement;
-    lbImg.src = 'Arbeiten/' + w.file; lbImg.alt = w.alt; lbCap.textContent = w.title + ' · ' + w.loc;
-    lb.classList.add('is-open'); lb.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
-    document.getElementById('lbClose').focus();
-  }
-  function closeLb() {
-    lb.classList.remove('is-open'); lb.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
-    if (lastFocus) lastFocus.focus();
-  }
-  document.getElementById('lbClose').addEventListener('click', closeLb);
-  lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb-stage')) closeLb(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('is-open')) closeLb(); });
 
   /* Pre-select package from price cards */
   document.querySelectorAll('[data-pick]').forEach(a => a.addEventListener('click', () => {
