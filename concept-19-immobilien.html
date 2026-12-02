@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="de-CH" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <!--__EXTERNAL_FONTS_START__-->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700,800&display=swap" rel="stylesheet">
+  <!--__EXTERNAL_FONTS_END__-->
+  <title>Immobilienfotografie Seeland &amp; Bern — Leandro Sinatra</title>
+  <meta name="description" content="Immobilienfotografie in Lyss, Biel und Bern: klare, helle Bilder für Inserate und Exposés. Pakete ab CHF 290, Lieferung innert 48 Stunden. Jetzt Shooting anfragen.">
+  <meta property="og:title" content="Immobilienfotografie Seeland &amp; Bern — Leandro Sinatra">
+  <meta property="og:description" content="Klare, helle Bilder, die Inserate öffnen lassen. Lieferung innert 48 Stunden.">
+  <meta property="og:image" content="Arbeiten/temple-of-concordia-sicily.webp">
+  <meta property="og:image:alt" content="Frontale Architekturaufnahme des Tempels der Eintracht bei klarem Licht">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Leandro Sinatra — Immobilienfotografie",
+    "url": "https://itsleoiso.ch/immobilien.html",
+    "description": "Immobilienfotografie für Makler, Verwaltungen und Eigentümer im Seeland, in Biel und in Bern.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Lyss", "addressCountry": "CH" },
+    "areaServed": ["Lyss", "Biel/Bienne", "Bern", "Seeland"],
+    "sameAs": ["https://www.instagram.com/itsleo.iso/"],
+    "email": "itsleo.iso.contact@gmail.com"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #F8F7F4;
+      --surface: #EFECE6;
+      --fg: #151412;
+      --body: #3E3C38;
+      --muted: #726F69;
+      --accent: #6E543B;
+      --accent-fg: #F8F7F4;
+      --hairline: rgba(21, 20, 18, 0.13);
+      --hairline-strong: rgba(21, 20, 18, 0.28);
+      --header-bg: rgba(248, 247, 244, 0.9);
+      --danger: #A3392B;
+      --font-sans: 'Switzer', 'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      --font-mono: 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --pad-x: clamp(20px, 4vw, 56px);
+      --header-h: 64px;
+    }
+    [data-theme="dark"] {
+      --bg: #0A0A0A;
+      --surface: #121212;
+      --fg: #F1EFEA;
+      --body: #C9C6BF;
+      --muted: #8B8983;
+      --accent: #C4A88B;
+      --accent-fg: #0A0A0A;
+      --hairline: rgba(241, 239, 234, 0.14);
+      --hairline-strong: rgba(241, 239, 234, 0.28);
+      --header-bg: rgba(10, 10, 10, 0.88);
+      --danger: #E27D6E;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 16px); background: var(--bg); color: var(--fg); -webkit-font-smoothing: antialiased; }
+    body { font-family: var(--font-sans); background: var(--bg); color: var(--fg); line-height: 1.55; overflow-x: hidden; transition: background-color 260ms var(--ease-out), color 260ms var(--ease-out); }
+    a { color: inherit; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    button { background: none; border: 0; cursor: pointer; }
+    img { display: block; max-width: 100%; height: auto; }
+    :focus-visible { outline: 1.5px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: 100%; max-width: 1360px; margin-inline: auto; padding-inline: var(--pad-x); }
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; letter-spacing: 0.08em; text-transform: uppercase; }
+    .skip { position: absolute; left: -999px; top: 8px; background: var(--fg); color: var(--bg); padding: 8px 12px; z-index: 1000; }
+    .skip:focus { left: 8px; }
+
+    /* Draft banner */
+    .draft { background: var(--fg); color: var(--bg); font-size: 11px; padding: 8px var(--pad-x); text-align: center; }
+
+    /* Header */
+    .site-header { position: sticky; top: 0; z-index: 500; height: var(--header-h); background: var(--header-bg); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--hairline); }
+    .header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+    .nav { display: flex; align-items: center; gap: clamp(14px, 2.6vw, 34px); }
+    .nav a:not(.btn) { font-size: 13px; color: var(--muted); text-decoration: none; padding: 6px 0; transition: color 180ms ease; }
+    .nav a:not(.btn):hover { color: var(--fg); }
+    .theme-btn { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 5px 10px; border: 1px solid var(--hairline); }
+    .theme-btn:hover { color: var(--fg); border-color: var(--accent); }
+
+    /* Buttons */
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; font-size: 14px; font-weight: 600; text-decoration: none; border: 1px solid var(--fg); background: var(--fg); color: var(--bg); transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease; }
+    .btn:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+    .btn.is-ghost { background: transparent; color: var(--fg); border-color: var(--hairline-strong); }
+    .btn.is-ghost:hover { border-color: var(--accent); color: var(--accent); background: transparent; }
+    .btn.is-small { padding: 9px 16px; font-size: 13px; }
+
+    /* Hero */
+    .hero { padding-block: clamp(40px, 7vw, 104px) clamp(48px, 6vw, 88px); }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+    .kicker { color: var(--accent); font-size: 11px; margin-bottom: 22px; }
+    h1 { font-size: clamp(32px, 4.6vw, 68px); hyphens: auto; overflow-wrap: break-word; line-height: 1.02; letter-spacing: -0.03em; font-weight: 700; }
+    .subline { margin-top: 24px; font-size: clamp(17px, 1.5vw, 21px); color: var(--body); max-width: 34em; }
+    .hero-cta { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-sign { margin-top: 32px; font-size: 12px; color: var(--muted); }
+    .hero-fig { position: relative; }
+    .hero-fig img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+    .hero-fig figcaption { margin-top: 10px; display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
+
+    /* Sections */
+    section.block { padding-block: clamp(48px, 7vw, 104px); border-top: 1px solid var(--hairline); }
+    .section-bar { display: flex; justify-content: space-between; gap: 16px; font-size: 11px; color: var(--muted); margin-bottom: clamp(28px, 4vw, 52px); }
+    .section-bar .label { color: var(--fg); }
+    h2 { font-size: clamp(28px, 3.6vw, 52px); line-height: 1.08; letter-spacing: -0.025em; font-weight: 700; max-width: 18em; }
+    .lead { margin-top: 20px; max-width: 40em; font-size: 18px; color: var(--body); }
+    h3 { font-size: 18px; font-weight: 650; letter-spacing: -0.01em; }
+    p { color: var(--body); }
+
+    /* Audience */
+    .cols-3 { margin-top: clamp(28px, 4vw, 48px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--hairline); }
+    .col { padding: 28px 28px 32px 0; }
+    .col + .col { padding-left: 28px; border-left: 1px solid var(--hairline); }
+    .col h3 { margin-bottom: 10px; }
+    .col p { font-size: 15px; }
+
+    /* Steps */
+    .steps { margin-top: clamp(28px, 4vw, 48px); list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--hairline); counter-reset: s; }
+    .steps li { counter-increment: s; padding: 24px 24px 8px 0; }
+    .steps li + li { padding-left: 24px; border-left: 1px solid var(--hairline); }
+    .steps li::before { content: "0" counter(s); font-family: var(--font-mono); font-size: 12px; color: var(--accent); letter-spacing: .08em; display: block; margin-bottom: 14px; }
+    .steps h3 { margin-bottom: 8px; }
+    .steps p { font-size: 15px; }
+
+    /* Packages */
+    .packages { margin-top: clamp(28px, 4vw, 48px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .pkg { border: 1px solid var(--hairline); padding: 28px; display: flex; flex-direction: column; background: var(--bg); position: relative; }
+    .pkg.is-featured { border-color: var(--fg); }
+    .pkg .tag { position: absolute; top: -10px; left: 24px; background: var(--fg); color: var(--bg); font-size: 10px; padding: 3px 10px; }
+    .pkg .price { margin: 14px 0 6px; font-size: 44px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+    .pkg .price small { font-size: 13px; font-weight: 500; color: var(--muted); letter-spacing: 0; margin-right: 6px; }
+    .pkg .for { font-size: 14px; color: var(--muted); min-height: 3em; }
+    .pkg dl { margin: 22px 0 26px; border-top: 1px solid var(--hairline); }
+    .pkg dl div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--hairline); font-size: 14px; }
+    .pkg dt { color: var(--muted); }
+    .pkg dd { text-align: right; color: var(--fg); }
+    .pkg .btn { margin-top: auto; justify-content: center; }
+    .note { margin-top: 18px; font-size: 13px; color: var(--muted); }
+
+    table.addons { margin-top: 40px; width: 100%; border-collapse: collapse; font-size: 15px; max-width: 760px; }
+    table.addons caption { text-align: left; font-size: 11px; color: var(--muted); padding-bottom: 12px; }
+    table.addons th, table.addons td { text-align: left; padding: 12px 0; border-top: 1px solid var(--hairline); font-weight: 400; }
+    table.addons td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+    table.addons tr:last-child th, table.addons tr:last-child td { border-bottom: 1px solid var(--hairline); }
+
+    /* Benefits + rights */
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 6vw, 96px); }
+    .benefits { list-style: none; border-top: 1px solid var(--hairline); }
+    .benefits li { padding: 18px 0; border-bottom: 1px solid var(--hairline); }
+    .benefits strong { display: block; color: var(--fg); margin-bottom: 4px; }
+    .benefits span { font-size: 15px; color: var(--body); }
+    .rights { margin-top: 28px; padding: 22px 24px; background: var(--surface); }
+    .rights h3 { margin-bottom: 8px; }
+    .rights p { font-size: 15px; }
+
+    /* Portfolio */
+    .gallery { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+    .gallery figure { margin: 0; }
+    .gallery button { display: block; width: 100%; padding: 0; overflow: hidden; background: var(--surface); }
+    .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--ease-out); }
+    .gallery button:hover img { transform: scale(1.025); }
+    .gallery figcaption { display: flex; justify-content: space-between; margin-top: 8px; font-size: 11px; color: var(--muted); }
+    .g1 { grid-column: span 7; } .g1 button { aspect-ratio: 3 / 2; }
+    .g2 { grid-column: span 5; } .g2 button { aspect-ratio: 4 / 5; }
+    .g3 { grid-column: span 4; } .g3 button { aspect-ratio: 3 / 4; }
+    .g4 { grid-column: span 4; } .g4 button { aspect-ratio: 3 / 4; }
+    .g5 { grid-column: span 4; } .g5 button { aspect-ratio: 3 / 4; }
+    .placeholder-note { margin-top: 24px; padding: 14px 18px; border: 1px dashed var(--hairline-strong); font-size: 13px; color: var(--muted); }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 6vw, 96px); align-items: start; }
+    .about-grid img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+    .about-copy p { margin-top: 18px; font-size: 18px; max-width: 34em; }
+    .about-copy h2 { margin-bottom: 8px; }
+    .about-copy .role { color: var(--accent); font-weight: 600; }
+
+    /* FAQ */
+    .faq { max-width: 860px; border-top: 1px solid var(--hairline); margin-top: clamp(28px, 4vw, 48px); }
+    .faq details { border-bottom: 1px solid var(--hairline); }
+    .faq summary { list-style: none; cursor: pointer; padding: 20px 0; display: flex; justify-content: space-between; gap: 16px; font-weight: 600; font-size: 17px; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; font-family: var(--font-mono); color: var(--accent); transition: transform 200ms ease; }
+    .faq details[open] summary::after { transform: rotate(45deg); }
+    .faq details p { padding: 0 0 22px; max-width: 42em; }
+
+    /* Form */
+    .form-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(28px, 6vw, 96px); }
+    form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 24px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    label, legend { font-size: 13px; font-weight: 600; }
+    .req { color: var(--accent); }
+    .hint { font-size: 12px; color: var(--muted); }
+    input, select, textarea { width: 100%; padding: 12px 14px; background: transparent; border: 1px solid var(--hairline-strong); border-radius: 0; transition: border-color 160ms ease; }
+    input:hover, select:hover, textarea:hover { border-color: var(--fg); }
+    input:focus-visible, select:focus-visible, textarea:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    textarea { min-height: 96px; resize: vertical; }
+    select option { background: var(--bg); color: var(--fg); }
+    .field.is-invalid input, .field.is-invalid select { border-color: var(--danger); }
+    .err { display: none; font-size: 12px; color: var(--danger); }
+    .field.is-invalid .err { display: block; }
+    .check { flex-direction: row; align-items: flex-start; gap: 10px; }
+    .check input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--accent); flex: none; }
+    .check label { font-weight: 400; color: var(--body); }
+    .check .err { margin-left: 28px; }
+    .form-status { grid-column: 1 / -1; font-size: 14px; padding: 14px 16px; display: none; }
+    .form-status.is-ok { display: block; background: var(--surface); }
+    .form-status.is-err { display: block; border: 1px solid var(--danger); color: var(--danger); }
+    .form-aside p { margin-top: 14px; }
+    .form-aside .small { font-size: 14px; color: var(--muted); }
+
+    /* Footer */
+    footer { border-top: 1px solid var(--hairline); padding-block: 48px 36px; }
+    .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+    .footer-grid h3 { font-size: 11px; color: var(--muted); font-weight: 500; margin-bottom: 12px; }
+    .footer-grid a, .footer-grid span { display: block; font-size: 14px; margin-bottom: 6px; text-decoration: none; }
+    .footer-grid a:hover { color: var(--accent); }
+    .footer-bottom { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--hairline); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 11px; color: var(--muted); }
+    .legal { margin-top: 40px; padding: 20px 24px; background: var(--surface); font-size: 13px; color: var(--body); }
+    .legal h3 { font-size: 14px; margin-bottom: 6px; }
+    .legal + .legal { margin-top: 12px; }
+
+    /* Lightbox */
+    .lightbox { position: fixed; inset: 0; z-index: 2000; background: var(--bg); display: none; flex-direction: column; }
+    .lightbox.is-open { display: flex; }
+    .lb-top { display: flex; justify-content: space-between; align-items: center; padding: 16px var(--pad-x); font-size: 11px; }
+    .lb-stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 0 var(--pad-x) var(--pad-x); }
+    .lb-stage img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+    @media (max-width: 960px) {
+      .hero-grid, .two, .about-grid, .form-grid { grid-template-columns: 1fr; }
+      .packages { grid-template-columns: 1fr; }
+      .cols-3 { grid-template-columns: 1fr; }
+      .col, .col + .col { padding: 22px 0; border-left: 0; }
+      .col + .col { border-top: 1px solid var(--hairline); }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .steps li:nth-child(3) { padding-left: 0; border-left: 0; }
+      .steps li:nth-child(n+3) { border-top: 1px solid var(--hairline); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .nav a.hide-m { display: none; }
+      .g1, .g2 { grid-column: span 12; }
+      .g3, .g4, .g5 { grid-column: span 6; }
+    }
+    @media (max-width: 560px) {
+      form { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; }
+      .steps li, .steps li + li { padding-left: 0; border-left: 0; }
+      .steps li + li { border-top: 1px solid var(--hairline); }
+      .nav .theme-btn { display: none; }
+      .g3, .g4, .g5 { grid-column: span 12; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  </style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="draft mono">Entwurf · Konzept 19 · Preise, Lieferzeit und Einsatzgebiet sind Vorschläge und noch zu bestätigen</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#start">Leandro Sinatra</a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a class="hide-m" href="#immobilien">Immobilien</a>
+      <a class="hide-m" href="#portfolio">Portfolio</a>
+      <a class="hide-m" href="#ueber">Über</a>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Farbschema wechseln">Dunkel</button>
+      <a class="btn is-small" href="#anfrage">Anfrage</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+  <!-- HERO -->
+  <section class="hero wrap" id="start">
+    <div class="hero-grid">
+      <div>
+        <p class="kicker mono">Immobilienfotografie · Lyss</p>
+        <h1>Immobilienfotografie im Seeland und in Bern</h1>
+        <p class="subline">Klare, helle Bilder, die Inserate öffnen lassen. Lieferung innert 48 Stunden.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#anfrage">Shooting anfragen →</a>
+          <a class="btn is-ghost" href="#pakete">Pakete &amp; Preise ansehen</a>
+        </div>
+        <p class="hero-sign">Leandro Sinatra · Fotograf aus Lyss · Klarheit statt Dekoration, Struktur statt Zufall.</p>
+      </div>
+      <figure class="hero-fig">
+        <img src="Arbeiten/temple-of-concordia-sicily.webp" alt="Frontale Architekturaufnahme des Tempels der Eintracht bei klarem Licht" width="2200" height="1467">
+        <figcaption class="mono"><span>Architekturstudie · Platzhalter</span><span>Gerade Linien, ehrliche Farben</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- IMMOBILIEN -->
+  <section class="block" id="immobilien">
+    <div class="wrap">
+      <div class="section-bar mono"><span class="label">Immobilien</span><span>Seeland · Biel · Bern</span></div>
+      <h2>Ein Inserat wird in Sekunden beurteilt.</h2>
+      <p class="lead">Ich fotografiere Wohnungen, Häuser und Mehrfamilienhäuser so, dass Licht, Raum und Zustand ehrlich und klar sichtbar sind. Das gibt Interessenten Vertrauen und Ihnen bessere Anfragen.</p>
+
+      <div class="cols-3">
+        <div class="col"><h3>Makler und Verwaltungen</h3><p>Die regelmässig Objekte inserieren und einen verlässlichen Fotografen suchen.</p></div>
+        <div class="col"><h3>Eigentümer</h3><p>Die selbst verkaufen oder vermieten.</p></div>
+        <div class="col"><h3>Bauherren und Architekten</h3><p>Die ein fertiges Objekt dokumentieren möchten – hier kommt mein Blick für Architektur ins Spiel.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="ablauf">
+    <div class="wrap">
+      <div class="section-bar mono"><span class="label">Ablauf</span><span>4 Schritte</span></div>
+      <h2>So läuft es ab</h2>
+      <ol class="steps">
+        <li><h3>Anfrage</h3><p>Sie senden Adresse, Wunschtermin und Paket. Ich melde mich innert 24 Stunden.</p></li>
+        <li><h3>Vorbereitung</h3><p>Sie erhalten eine kurze Checkliste: Licht an, Vorhänge offen, Oberflächen frei.</p></li>
+        <li><h3>Shooting</h3><p>Ich fotografiere vor Ort. Für eine Wohnung bis 100&nbsp;m² rechne ich mit etwa 1,5–2 Stunden.</p></li>
+        <li><h3>Lieferung</h3><p>Die bearbeiteten Bilder erhalten Sie innert 48 Stunden als Download-Link, bereit für Inserat und Exposé.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="pakete">
+    <div class="wrap">
+      <div class="section-bar mono"><span class="label">Pakete &amp; Preise</span><span>CHF · [exkl./inkl. MwSt. offen]</span></div>
+      <h2>Pakete und Preise</h2>
+
+      <div class="packages">
+        <article class="pkg">
+          <h3>Kompakt</h3>
+          <div class="price"><small>CHF</small>290</div>
+          <p class="for">Kleinere Wohnung, einfaches Inserat</p>
+          <dl>
+            <div><dt>Bilder</dt><dd>12</dd></div>
+            <div><dt>Dauer vor Ort</dt><dd>bis ca. 1,5 Std.</dd></div>
+            <div><dt>Bearbeitung</dt><dd>Farbe, Belichtung, gerade Linien</dd></div>
+            <div><dt>Aussenaufnahmen</dt><dd>1</dd></div>
+            <div><dt>Lieferung</dt><dd>48 Std.</dd></div>
+            <div><dt>Korrekturrunde</dt><dd>1</dd></div>
+          </dl>
+          <a class="btn is-ghost" href="#anfrage" data-pick="Kompakt">Kompakt anfragen</a>
+        </article>
+        <article class="pkg is-featured">
+          <span class="tag mono">Meistgewählt</span>
+          <h3>Standard</h3>
+          <div class="price"><small>CHF</small>390</div>
+          <p class="for">Wohnung oder Haus, Standard-Inserat</p>
+          <dl>
+            <div><dt>Bilder</dt><dd>18</dd></div>
+            <div><dt>Dauer vor Ort</dt><dd>bis ca. 2,5 Std.</dd></div>
+            <div><dt>Bearbeitung</dt><dd>wie Kompakt, plus Fensterblick-Korrektur</dd></div>
+            <div><dt>Aussenaufnahmen</dt><dd>2–3</dd></div>
+            <div><dt>Lieferung</dt><dd>48 Std.</dd></div>
+            <div><dt>Korrekturrunde</dt><dd>1</dd></div>
+          </dl>
+          <a class="btn" href="#anfrage" data-pick="Standard">Standard anfragen</a>
+        </article>
+        <article class="pkg">
+          <h3>Premium</h3>
+          <div class="price"><small>CHF</small>590</div>
+          <p class="for">Grössere Objekte, Exposé, Verkauf</p>
+          <dl>
+            <div><dt>Bilder</dt><dd>25</dd></div>
+            <div><dt>Dauer vor Ort</dt><dd>bis ca. 4 Std.</dd></div>
+            <div><dt>Bearbeitung</dt><dd>wie Standard, plus Detailretusche</dd></div>
+            <div><dt>Aussenaufnahmen</dt><dd>4–5 inkl. Umgebung</dd></div>
+            <div><dt>Lieferung</dt><dd>72 Std.</dd></div>
+            <div><dt>Korrekturrunde</dt><dd>2</dd></div>
+          </dl>
+          <a class="btn is-ghost" href="#anfrage" data-pick="Premium">Premium anfragen</a>
+        </article>
+      </div>
+
+      <table class="addons">
+        <caption class="mono">Optional dazubuchbar</caption>
+        <tbody>
+          <tr><th scope="row">Zusätzliches Bild</th><td>CHF 25 pro Bild</td></tr>
+          <tr><th scope="row">Dämmerungsaufnahme Aussen</th><td>CHF 90</td></tr>
+          <tr><th scope="row">Express-Lieferung (24 Std.)</th><td>CHF 90</td></tr>
+          <tr><th scope="row">Anfahrt ausserhalb Seeland · Biel · Bern</th><td>CHF 0.70 / km</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Drohnenaufnahmen sind bewusst nicht aufgeführt – nur anbieten, wenn Drohne und Bewilligung vorhanden sind. Sie sind unsicher, welches Paket passt? Schreiben Sie mir kurz Grösse und Art des Objekts, ich empfehle das passende Paket.</p>
+    </div>
+  </section>
+
+  <section class="block" id="vorteile">
+    <div class="wrap two">
+      <div>
+        <div class="section-bar mono"><span class="label">Was Sie bekommen</span></div>
+        <h2>Was Sie bekommen</h2>
+        <div class="rights">
+          <h3>Bildnutzung</h3>
+          <p>Die Bilder dürfen Sie für das jeweilige Objekt nutzen: Inserate auf Portalen, Exposé, Website und Social Media. Eine Weitergabe an Dritte oder Nutzung für andere Objekte bitte vorab mit mir besprechen. Das Urheberrecht bleibt bei mir.</p>
+          <p class="hint" style="margin-top:10px;">Vorschlag – vor Veröffentlichung rechtlich prüfen.</p>
+        </div>
+      </div>
+      <ul class="benefits">
+        <li><strong>Gerade Linien, ehrliche Farben.</strong><span>Bilder, die den Raum zeigen, wie er ist, ohne übertriebene Effekte.</span></li>
+        <li><strong>Verlässlich.</strong><span>Pünktlich vor Ort, vorbereitet, mit klarem Liefertermin.</span></li>
+        <li><strong>Ein Ansprechpartner.</strong><span>Anfrage, Shooting und Bearbeitung laufen über mich.</span></li>
+        <li><strong>Auge für Architektur.</strong><span>Ich komme aus der Architektur- und Landschaftsfotografie und achte auf Proportionen, Licht und Linien.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="block" id="portfolio">
+    <div class="wrap">
+      <div class="section-bar mono"><span class="label">Portfolio</span><span>Freie Arbeiten</span></div>
+      <h2>Mein Blick für Linie, Licht und Proportion</h2>
+      <p class="lead">Freie Arbeiten aus Sizilien, dem Schweizer Jura und der Natur. Referenzobjekte folgen, sobald die ersten Shootings abgeschlossen sind.</p>
+      <div class="gallery" id="gallery" style="margin-top:40px"></div>
+      <p class="placeholder-note">Platzhalter: Hier kommen 2 vollständige Immobilien-Sets (je 12–15 Bilder) hin, sobald sie fotografiert sind (Shot-Liste in Abschnitt 6 des Launch-Pakets).</p>
+    </div>
+  </section>
+
+  <!-- ÜBER -->
+  <section class="block" id="ueber">
+    <div class="wrap">
+      <div class="section-bar mono"><span class="label">Über</span><span>Lyss, Kanton Bern</span></div>
+      <div class="about-grid">
+        <img src="Arbeiten/leandro-sinatra-portrait.webp" alt="Porträt von Leandro Sinatra" width="1000" height="1000" loading="lazy">
+        <div class="about-copy">
+          <h2>Leandro Sinatra</h2>
+          <p class="role">Fotograf aus Lyss.</p>
+          <p>Ich fotografiere Immobilien so, wie ich seit Jahren Architektur und Landschaft fotografiere: mit Geduld für das richtige Licht, mit Blick für gerade Linien und klare Proportionen. Für Sie heisst das: ehrliche Bilder, auf die Sie sich verlassen können, pünktlich geliefert.</p>
+          <p>Ich arbeite für Makler, Verwaltungen und Eigentümer im Seeland, in Biel und in Bern. Neben der Immobilienfotografie entstehen freie Arbeiten in Sizilien, im Schweizer Jura und in der Natur. Sie finden sie im <a href="#portfolio" style="text-decoration:underline;text-underline-offset:3px">Portfolio</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-bar mono"><span class="label">Häufige Fragen</span><span>07</span></div>
+      <h2>Häufige Fragen</h2>
+      <div class="faq">
+        <details><summary>Muss ich die Wohnung aufräumen?</summary><p>Eine kurze Vorbereitung hilft sehr. Sie erhalten eine Checkliste. Kleine Dinge richte ich vor Ort mit Ihnen ein.</p></details>
+        <details><summary>Was, wenn das Wetter schlecht ist?</summary><p>Innenaufnahmen funktionieren fast bei jedem Wetter. Für Aussenaufnahmen verschieben wir den Termin kostenlos, wenn es nötig ist.</p></details>
+        <details><summary>Sind die Bilder retuschiert?</summary><p>Ich korrigiere Farbe, Belichtung und Linien. Ich verändere keine Mängel, die den Zustand des Objekts betreffen. Ehrlichkeit schützt Sie vor Enttäuschungen bei der Besichtigung.</p></details>
+        <details><summary>Wie schnell bekomme ich die Bilder?</summary><p>Innert 48 Stunden nach dem Shooting. Express ist möglich.</p></details>
+        <details><summary>In welchem Format bekomme ich die Bilder?</summary><p>Als hochaufgelöste JPG-Dateien, bereit für Portale und Print, per Download-Link.</p></details>
+        <details><summary>Wo sind Sie tätig?</summary><p>Im Seeland, in Biel und in Bern. Weitere Orte auf Anfrage.</p></details>
+        <details><summary>Wie kann ich bezahlen?</summary><p>Per Rechnung innert 10 Tagen nach Lieferung.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANFRAGE -->
+  <section class="block" id="anfrage">
+    <div class="wrap">
+      <div class="section-bar mono"><span class="label">Anfrage</span><span>Antwort innert 24 Std.</span></div>
+      <div class="form-grid">
+        <div class="form-aside">
+          <h2>Shooting anfragen</h2>
+          <p class="lead" style="font-size:16px">Beschreiben Sie kurz Ihr Objekt. Ich melde mich innert 24 Stunden mit einem Vorschlag für Termin und Paket.</p>
+          <p class="small">Bereit für bessere Inseratsbilder? Senden Sie mir Adresse und Wunschtermin.</p>
+        </div>
+
+        <form id="inquiry" novalidate>
+          <div class="field"><label for="f-name">Name <span class="req">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required><span class="err">Bitte ergänzen Sie dieses Feld, damit ich Ihnen antworten kann.</span></div>
+          <div class="field"><label for="f-firma">Firma / Agentur</label><input id="f-firma" name="firma" type="text" autocomplete="organization"><span class="hint">Falls zutreffend</span></div>
+          <div class="field"><label for="f-mail">E-Mail <span class="req">*</span></label><input id="f-mail" name="mail" type="email" autocomplete="email" required><span class="hint">Dorthin sende ich meine Antwort.</span><span class="err" data-err-empty="Bitte ergänzen Sie dieses Feld, damit ich Ihnen antworten kann." data-err-bad="Diese E-Mail-Adresse scheint nicht zu stimmen. Bitte prüfen Sie sie noch einmal.">Bitte ergänzen Sie dieses Feld, damit ich Ihnen antworten kann.</span></div>
+          <div class="field"><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"><span class="hint">Nur, falls Sie lieber telefonisch sprechen.</span></div>
+          <div class="field"><label for="f-art">Art des Objekts <span class="req">*</span></label>
+            <select id="f-art" name="art" required><option value="">Bitte wählen</option><option>Wohnung</option><option>Haus</option><option>Mehrfamilienhaus</option><option>Gewerbe</option><option>Anderes</option></select>
+            <span class="err">Bitte ergänzen Sie dieses Feld, damit ich Ihnen antworten kann.</span></div>
+          <div class="field"><label for="f-flaeche">Wohnfläche (ca.)</label><input id="f-flaeche" name="flaeche" type="number" min="0" inputmode="numeric"><span class="hint">in m²</span></div>
+          <div class="field full"><label for="f-adresse">Adresse des Objekts <span class="req">*</span></label><input id="f-adresse" name="adresse" type="text" autocomplete="street-address" required><span class="hint">Strasse, PLZ, Ort</span><span class="err">Bitte ergänzen Sie dieses Feld, damit ich Ihnen antworten kann.</span></div>
+          <div class="field"><label for="f-termin">Wunschtermin</label><input id="f-termin" name="termin" type="text"><span class="hint">Zwei Alternativen helfen.</span></div>
+          <div class="field"><label for="f-paket">Paket</label>
+            <select id="f-paket" name="paket"><option>Weiss ich noch nicht</option><option>Kompakt</option><option>Standard</option><option>Premium</option></select></div>
+          <div class="field full"><label for="f-zugang">Zugang zum Objekt</label><input id="f-zugang" name="zugang" type="text"><span class="hint">Wer schliesst auf? Kontaktperson und Telefon.</span></div>
+          <div class="field full"><label for="f-hinweise">Besonderheiten</label><textarea id="f-hinweise" name="hinweise"></textarea><span class="hint">z. B. Garten, Terrasse, Aussicht, Bewohner anwesend</span></div>
+          <div class="field full check"><input id="f-dsg" name="dsg" type="checkbox" required><label for="f-dsg">Ich habe die <a href="#datenschutz" style="text-decoration:underline">Datenschutzerklärung</a> gelesen. <span class="req">*</span></label><span class="err">Bitte bestätigen Sie die Datenschutzerklärung.</span></div>
+          <div class="full" style="grid-column:1/-1"><button class="btn" type="submit">Anfrage senden</button></div>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><h3 class="mono">Kontakt</h3><a href="mailto:itsleo.iso.contact@gmail.com">itsleo.iso.contact@gmail.com</a><span style="color:var(--muted)">Empfehlung: Adresse unter eigener Domain, z. B. kontakt@itsleoiso.ch</span></div>
+      <div><h3 class="mono">Social</h3><a href="https://www.instagram.com/itsleo.iso/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+      <div><h3 class="mono">Rechtliches</h3><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></div>
+      <div><h3 class="mono">Konzept 19</h3><span class="mono" style="font-size:11px;color:var(--muted)">Immobilien · Launch-Paket</span><a href="index.html">← Alle Konzepte</a></div>
+    </div>
+
+    <div class="legal" id="impressum"><h3>Impressum (Platzhalter)</h3><p>Leandro Sinatra · Fotografie · Lyss, Schweiz · [Strasse, PLZ] · [Telefon] · itsleo.iso.contact@gmail.com. Vor Livegang vollständig ergänzen und prüfen, was für Sie gilt.</p></div>
+    <div class="legal" id="datenschutz"><h3>Datenschutzerklärung (Platzhalter)</h3><p>Das Anfrageformular erzeugt in dieser Vorschau eine E-Mail in Ihrem Mailprogramm; es werden keine Daten auf einem Server gespeichert. Für den Livegang mit echtem Formular-Versand ist eine vollständige Datenschutzerklärung nötig.</p></div>
+
+    <div class="footer-bottom mono"><span>© 2026 Leandro Sinatra · Lyss, Schweiz</span><span>Alle Rechte vorbehalten</span></div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto im Vollbild" aria-hidden="true">
+  <div class="lb-top mono"><span id="lbCap"></span><button type="button" class="theme-btn" id="lbClose">Schliessen ✕</button></div>
+  <div class="lb-stage"><img id="lbImg" src="" alt=""></div>
+</div>
+
+<script>
+(() => {
+  const EMAIL = "itsleo.iso.contact@gmail.com";
+
+  /* Theme */
+  const root = document.documentElement, tbtn = document.getElementById('themeToggle');
+  tbtn.addEventListener('click', () => {
+    const dark = root.dataset.theme !== 'dark';
+    root.dataset.theme = dark ? 'dark' : 'light';
+    tbtn.textContent = dark ? 'Hell' : 'Dunkel';
+  });
+
+  /* Portfolio (free work, placeholder for real property sets) */
+  const WORKS = [
+    { cls: 'g1', file: 'vallorbe-caves.webp', title: 'Grotten von Vallorbe', loc: 'Jura', alt: 'Moosbewachsene Felsen mit fliessendem Wasser in den Grotten von Vallorbe', w: 2200, h: 1467 },
+    { cls: 'g2', file: 'creux-du-van-landscape.webp', title: 'Kante des Jura', loc: 'Creux du Van', alt: 'Wegweiser und Weite am Creux du Van', w: 1467, h: 2200 },
+    { cls: 'g3', file: 'icaro-caduto-sicily.webp', title: 'Icaro Caduto', loc: 'Sizilien', alt: 'Schwarzweisse Aufnahme der liegenden Ikarus-Skulptur im Valle dei Templi', w: 2200, h: 1467 },
+    { cls: 'g4', file: 'temple-of-concordia-sicily.webp', title: 'Tempel der Eintracht', loc: 'Sizilien', alt: 'Dorischer Tempel der Eintracht im Valle dei Templi', w: 2200, h: 1467 },
+    { cls: 'g5', file: 'monochrome-natural-texture.webp', title: 'Kuh', loc: 'Creux du Van', alt: 'Braune Kuh mit Ohrmarke vor blauem Himmel', w: 1467, h: 2200 }
+  ];
+  const gal = document.getElementById('gallery');
+  WORKS.forEach((w, i) => {
+    const fig = document.createElement('figure');
+    fig.className = w.cls;
+    fig.innerHTML = `<button type="button" aria-label="${w.title} im Vollbild öffnen"><img src="Arbeiten/${w.file}" alt="${w.alt}" width="${w.w}" height="${w.h}" loading="lazy"></button><figcaption class="mono"><span>${String(i+1).padStart(2,'0')} ${w.title}</span><span>${w.loc}</span></figcaption>`;
+    fig.querySelector('button').addEventListener('click', () => openLb(w));
+    gal.appendChild(fig);
+  });
+
+  /* Lightbox */
+  const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+  let lastFocus = null;
+  function openLb(w) {
+    lastFocus = document.activeElement;
+    lbImg.src = 'Arbeiten/' + w.file; lbImg.alt = w.alt; lbCap.textContent = w.title + ' · ' + w.loc;
+    lb.classList.add('is-open'); lb.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('lbClose').focus();
+  }
+  function closeLb() {
+    lb.classList.remove('is-open'); lb.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  }
+  document.getElementById('lbClose').addEventListener('click', closeLb);
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb-stage')) closeLb(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('is-open')) closeLb(); });
+
+  /* Pre-select package from price cards */
+  document.querySelectorAll('[data-pick]').forEach(a => a.addEventListener('click', () => {
+    document.getElementById('f-paket').value = a.dataset.pick;
+  }));
+
+  /* Form: validate, then compose a mail (no backend in this prototype) */
+  const form = document.getElementById('inquiry'), status = document.getElementById('formStatus');
+  const mailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  function mark(el, bad, msg) {
+    const f = el.closest('.field');
+    f.classList.toggle('is-invalid', bad);
+    if (msg) f.querySelector('.err').textContent = msg;
+    el.setAttribute('aria-invalid', bad ? 'true' : 'false');
+  }
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    status.className = 'form-status';
+    let firstBad = null, bad;
+    const check = (el, isBad, msg) => { mark(el, isBad, msg); if (isBad && !firstBad) firstBad = el; };
+    ['f-name', 'f-adresse', 'f-art'].forEach(id => { const el = document.getElementById(id); check(el, !el.value.trim()); });
+    const m = document.getElementById('f-mail'), err = m.closest('.field').querySelector('.err');
+    check(m, !mailOk(m.value.trim()), m.value.trim() ? err.dataset.errBad : err.dataset.errEmpty);
+    const d = document.getElementById('f-dsg'); check(d, !d.checked);
+    if (firstBad) { firstBad.focus(); return; }
+
+    const v = n => form.elements[n].value.trim() || '–';
+    const body = [
+      `Name: ${v('name')}`, `Firma: ${v('firma')}`, `E-Mail: ${v('mail')}`, `Telefon: ${v('tel')}`,
+      `Objektart: ${v('art')}`, `Adresse: ${v('adresse')}`, `Wohnfläche: ${v('flaeche')} m²`,
+      `Wunschtermin: ${v('termin')}`, `Paket: ${v('paket')}`, `Zugang: ${v('zugang')}`, `Besonderheiten: ${v('hinweise')}`
+    ].join('\n');
+    const url = `mailto:${EMAIL}?subject=${encodeURIComponent('Shooting-Anfrage: ' + v('adresse'))}&body=${encodeURIComponent(body)}`;
+    try {
+      window.location.href = url;
+      status.className = 'form-status is-ok';
+      status.textContent = 'Danke, Ihre Anfrage ist bereit. Bitte senden Sie die geöffnete E-Mail ab. Ich melde mich innert 24 Stunden bei Ihnen.';
+    } catch (_) {
+      status.className = 'form-status is-err';
+      status.textContent = 'Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie direkt an ' + EMAIL + '.';
+    }
+  });
+  form.querySelectorAll('input,select').forEach(el => el.addEventListener('input', () => el.closest('.field').classList.remove('is-invalid')));
+})();
+</script>
+</body>
+</html>
